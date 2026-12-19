@@ -1,0 +1,131 @@
+{
+  "users": [
+    {
+      "id": "c0bd",
+      "username": "dilipsuthar",
+      "email": "dilipsuthar055@gmail.com",
+      "password": "123456",
+      "createdAt": "2025-04-02T10:42:30.847Z"
+    },
+    {
+      "id": "7fd5",
+      "username": "dilipsuthar",
+      "email": "dilipsuthar0055@gmail.com",
+      "password": "123456789",
+      "createdAt": "2025-04-02T12:21:46.336Z"
+    },
+    {
+      "id": "5182",
+      "username": "daskdn",
+      "email": "dk@123gmail.com",
+      "password": "456123",
+      "createdAt": "2025-04-07T11:13:40.041Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "141a",
+      "title": "Wine Floral Buta Patterned Saree with Stone Embellishments",
+      "price": "4999",
+      "category": "Sarees",
+      "image": "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744187340/productImg/dqvrusmcbdptx0pu3kmu.avif",
+      "images": [
+        "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744187313/productImg/wdbcmk8urmiq4urvx2cr.avif",
+        "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744187315/productImg/e3xymu886wsstool86dz.avif"
+      ],
+      "stock": "5",
+      "brand": "Kalakari",
+      "description": "Indulge in elegance with the mesmerizing wine saree, boasting a delicate floral buta pattern adorned with intricate stone work throughout its body. The border steals the show with its exquisite bel buti design, adding a touch of opulence. Pair this regal ensemble with antique gold jewelry and a sleek updo to exude timeless grace at any cultural event.",
+      "video": "https://res.cloudinary.com/dk7s7qpyu/video/upload/v1744187294/absolltkpf1k9nqdq6iu.mp4",
+      "createdAt": "2025-04-09T08:30:36.888Z",
+      "rating": "3",
+      "updatedAt": "2025-04-09T08:58:20.542Z"
+    },
+    {
+      "id": "ffce",
+      "title": "Soft Green Jaal Embroidered Saree with Bagh Motifs and Sequin Work",
+      "price": "7999",
+      "category": "Sarees",
+      "image": "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744191872/productImg/idxjs01ea3bxfgvydxtj.avif",
+      "images": [
+        "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744191881/productImg/varmmrkbewzhisxqecy0.avif",
+        "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744191893/productImg/snakv2pyhhrn5h5bwzi9.avif",
+        "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744191901/productImg/ysntwhunowblk4vjyr7c.avif"
+      ],
+      "stock": "10",
+      "brand": "Kalakari",
+      "description": "Elevate your elegance with our soft green jaal embroidered saree, featuring exquisite Bagh motifs and shimmering sequin work. Crafted from lightweight fabric, this saree drapes beautifully, ensuring comfort for all-day wear. For a stunning look, pair it with a contrasting blouse and statement earrings, allowing the beautiful motifs and sequins to shine brilliantly.",
+      "video": "",
+      "rating": "4",
+      "createdAt": "2025-04-09T09:46:19.471Z"
+    },
+    {
+      "id": "2b6a",
+      "title": "Mustard Zariwork Organza Fabric Readymade Salwar Suit",
+      "price": "2799",
+      "category": "Kurtis",
+      "image": "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744192198/productImg/ru0wgv0inm9u9rpgb0eu.webp",
+      "images": [
+        "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744192205/productImg/vervwfhmw6zjevihdexh.webp",
+        "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744192206/productImg/dpopgtivgjm7z2ecwvzd.avif",
+        "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744192207/productImg/yt46kmehr080ts8l1y1v.avif"
+      ],
+      "stock": "5",
+      "brand": "Kalakari",
+      "description": "- Mustard Salwar Suit in Organza Fabric\n- The Salwar Suit is embellished with Zariwork embroidery\n- Accompanied with a bottom and dupatta\n- Comes with the Koskii promise of premium quality",
+      "video": "",
+      "rating": "5",
+      "createdAt": "2025-04-09T09:50:39.919Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "d2ae",
+      "username": "dilipsuthar",
+      "email": "dilipsuthar055@gmail.com",
+      "cartItems": [
+        {
+          "id": "efaf",
+          "title": "csdsc",
+          "price": "56683",
+          "category": "Sarees",
+          "image": "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744018075/productImg/wxpnbhpsjza2ahoferpk.jpg",
+          "images": [
+            "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744018050/productImg/nmvvhg52xcf8nrkeapyz.jpg",
+            "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744018055/productImg/fbyui81yblxuavvao0x1.png",
+            "https://res.cloudinary.com/dk7s7qpyu/image/upload/v1744018056/productImg/u0ovzr876sgbwqd5avef.png"
+          ],
+          "stock": "10",
+          "brand": "cdscds",
+          "description": "ccdc",
+          "createdAt": "2025-04-07T09:27:41.334Z",
+          "updatedAt": "2025-04-07T09:31:50.191Z",
+          "qty": 2
+        }
+      ],
+      "total": 113366,
+      "shippingAddress": {
+        "name": "Dilip",
+        "phone": "7220831311",
+        "address1": "xcxcdsc",
+        "address2": "bnmnnm",
+        "city": "cdcddc",
+        "state": "Rajasthan",
+        "pin": "bjnnm",
+        "country": "nkmn,m,"
+      },
+      "PaymentMethod": "cod",
+      "status": "Delivered",
+      "orderDate": "2025-04-08T14:09:12.487Z",
+      "orderTime": "7:39:12 PM",
+      "createdAt": "2025-04-08T14:09:12.487Z"
+    }
+  ],
+  "admin": [
+    {
+      "email": "admin@gmail.com",
+      "password": "789456123",
+      "id": "41c4"
+    }
+  ]
+}
